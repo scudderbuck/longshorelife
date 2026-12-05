@@ -31,6 +31,10 @@
   "checked": "2026-11-25",
   "imo": null
  },
+ "BELFAST": {
+  "checked": "2026-12-05",
+  "imo": "9894789"
+ },
  "BERGAMOT ACE": {
   "checked": "2026-10-24",
   "imo": "9403281"
@@ -127,6 +131,10 @@
   "checked": "2026-10-16",
   "imo": "9461477"
  },
+ "DISCOVERY TRADER": {
+  "checked": "2026-12-05",
+  "imo": "1131662"
+ },
  "ENGIADINA": {
   "checked": "2026-10-19",
   "imo": "9423592"
@@ -194,6 +202,10 @@
  "EVER SMILE": {
   "checked": "2026-10-19",
   "imo": "9300415"
+ },
+ "EVER SMILE MATSON ANCHORAGE": {
+  "checked": "2026-12-05",
+  "imo": null
  },
  "EVER STEADY": {
   "checked": "2026-11-16",
@@ -538,6 +550,10 @@
  "NEW ORLEANS": {
   "checked": "2026-10-26",
   "imo": "8767329"
+ },
+ "NOBLE ACE": {
+  "checked": "2026-12-05",
+  "imo": "9493365"
  },
  "NOCC ADRIATIC": {
   "checked": "2026-10-21",
