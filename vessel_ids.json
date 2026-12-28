@@ -91,6 +91,10 @@
   "checked": "2026-11-21",
   "imo": "9999383"
  },
+ "CLARK QUAY": {
+  "checked": "2026-12-28",
+  "imo": null
+ },
  "CMA CGM ALMAVIVA": {
   "checked": "2026-10-16",
   "imo": "9450648"
@@ -164,7 +168,7 @@
   "imo": "9777838"
  },
  "DUGONG ACE TIRRANNA": {
-  "checked": "2026-12-16",
+  "checked": "2026-12-28",
   "imo": null
  },
  "ENGIADINA": {
@@ -259,6 +263,10 @@
   "checked": "2026-12-14",
   "imo": "1139729"
  },
+ "FORTUNE GRACE": {
+  "checked": "2026-12-28",
+  "imo": "1044089"
+ },
  "FOS EXPRESS": {
   "checked": "2026-12-26",
   "imo": "9348699"
@@ -270,6 +278,14 @@
  "FREEDOM ACE": {
   "checked": "2026-11-07",
   "imo": "9293662"
+ },
+ "FUJI MARU": {
+  "checked": "2026-12-28",
+  "imo": "1035624"
+ },
+ "GENCO MAYFLOWER": {
+  "checked": "2026-12-28",
+  "imo": "9714680"
  },
  "GLORIOUS ACE": {
   "checked": "2026-10-24",
@@ -400,7 +416,7 @@
   "imo": "9946099"
  },
  "LAKE QARAOUN LAKE QARAOUN": {
-  "checked": "2026-12-19",
+  "checked": "2026-12-28",
   "imo": null
  },
  "LAKE QARAOUN TIRRANNA": {
@@ -522,6 +538,10 @@
  "MORNING CREST": {
   "checked": "2026-11-24",
   "imo": "9252204"
+ },
+ "MORNING CREST MORNING CREST": {
+  "checked": "2026-12-28",
+  "imo": null
  },
  "MORNING LADY": {
   "checked": "2026-11-07",
@@ -678,6 +698,10 @@
  "OCEAN FREEDOM": {
   "checked": "2026-11-20",
   "imo": "9776638"
+ },
+ "OCEAN MEMORY": {
+  "checked": "2026-12-28",
+  "imo": null
  },
  "ONE DURBAN": {
   "checked": "2026-10-19",
